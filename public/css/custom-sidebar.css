@@ -1,0 +1,204 @@
+/* Custom Sidebar Styles with Higher Specificity */
+
+/* Override base sidebar styles */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a {
+    color: #5A6A85 !important;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for sidebar menu items */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover {
+    background-color: rgba(13, 109, 250, 0.1) !important;
+    color: #0D6DFA !important;
+    border-radius: 4px;
+}
+
+/* Icons */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a i,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a svg {
+    color: #5A6A85 !important;
+    stroke: #5A6A85 !important;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for icons */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover i,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover svg {
+    color: #0D6DFA !important;
+    stroke: #0D6DFA !important;
+}
+
+/* Active menu item */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active {
+    background-color: rgba(13, 109, 250, 0.1) !important;
+    color: #0D6DFA !important;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* Active menu icon */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active i,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active svg {
+    color: #0D6DFA !important;
+    stroke: #0D6DFA !important;
+}
+
+/* Submenu */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li .sidebar-submenu li a {
+    color: #5A6A85 !important;
+    transition: all 0.3s ease;
+}
+
+/* Submenu hover effect */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li .sidebar-submenu li a:hover {
+    color: #0D6DFA !important;
+    background-color: rgba(13, 109, 250, 0.05) !important;
+}
+
+/* Force override for active/hover states */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover span,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active span {
+    color: #0D6DFA !important;
+}
+
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover i,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a:hover svg,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active i,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.active svg {
+    color: #0D6DFA !important;
+    stroke: #0D6DFA !important;
+}
+
+/* Specific style for sidebar title text */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.sidebar-title:hover span,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.sidebar-title.active span {
+    color: #0D6DFA !important;
+    transition: color 0.3s ease;
+}
+
+/* Hover effect for parent menu with dropdown */
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.sidebar-title:hover,
+.page-wrapper.compact-wrapper .page-body-wrapper.sidebar-icon .sidebar-main .sidebar-links > li > a.sidebar-title.active {
+    color: #0D6DFA !important;
+}
+
+/* Override any inline styles */
+[style*="color: #FFA500"],
+[style*="color:#FFA500"],
+[style*="color: orange"],
+[style*="color:orange"] {
+    color: #0D6DFA !important;
+    stroke: #0D6DFA !important;
+}
+
+/* Remove default yellow background from DataTables */
+table.dataTable tbody tr {
+    background-color: transparent !important;
+}
+
+/* ========================================= */
+/* DATATABLE PAGINATION - CUSTOM COLOR      */
+/* ========================================= */
+
+/* Remove any yellow background from pagination */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    background-image: none !important;
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+}
+
+/* Active page - WARNA #243443 */
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:focus,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:active {
+    background: #243443 !important;
+    background-color: #243443 !important;
+    background-image: none !important;
+    border-color: #243443 !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(36, 52, 67, 0.2) !important;
+}
+
+/* Hover effect untuk pagination buttons */
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+    background: #243443 !important;
+    background-color: #243443 !important;
+    background-image: none !important;
+    border-color: #243443 !important;
+    color: #ffffff !important;
+}
+
+/* Focus state */
+.dataTables_wrapper .dataTables_paginate .paginate_button:focus {
+    outline: none !important;
+    box-shadow: 0 0 0 0.2rem rgba(36, 52, 67, 0.25) !important;
+}
+
+/* Disabled state tetap abu-abu */
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled,
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled:hover,
+.dataTables_wrapper .dataTables_paginate .paginate_button.disabled:active {
+    background: #f8f9fa !important;
+    background-color: #f8f9fa !important;
+    background-image: none !important;
+    border-color: #dee2e6 !important;
+    color: #6c757d !important;
+    cursor: not-allowed !important;
+}
+
+/* Default pagination button style */
+.dataTables_wrapper .dataTables_paginate .paginate_button {
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    background-image: none !important;
+    border-color: #dee2e6 !important;
+    color: #243443 !important;
+    transition: all 0.3s ease;
+    border-radius: 4px;
+    margin: 0 2px;
+}
+
+/* Previous & Next buttons specific */
+.dataTables_wrapper .dataTables_paginate .paginate_button.previous,
+.dataTables_wrapper .dataTables_paginate .paginate_button.next {
+    font-weight: 500;
+    background: #ffffff !important;
+    background-color: #ffffff !important;
+    background-image: none !important;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button.previous:hover,
+.dataTables_wrapper .dataTables_paginate .paginate_button.next:hover {
+    background: #243443 !important;
+    background-color: #243443 !important;
+    background-image: none !important;
+    color: #ffffff !important;
+}
+
+/* Pagination wrapper spacing */
+.dataTables_wrapper .dataTables_paginate {
+    padding: 15px 0;
+}
+
+/* Extra specificity untuk override semua background */
+.dataTables_wrapper .dataTables_paginate .paginate_button,
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover,
+.dataTables_wrapper .dataTables_paginate .paginate_button:active,
+.dataTables_wrapper .dataTables_paginate .paginate_button:visited {
+    background-image: none !important;
+}
+
+/* Override Bootstrap default pagination jika ada */
+.pagination .page-item.active .page-link {
+    background-color: #243443 !important;
+    border-color: #243443 !important;
+}
+
+.pagination .page-link:hover {
+    background-color: #243443 !important;
+    border-color: #243443 !important;
+    color: #ffffff !important;
+}
